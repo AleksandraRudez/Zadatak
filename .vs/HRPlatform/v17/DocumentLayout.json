@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\dtos\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\models\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\models\\hrdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\services\\skillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\services\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\services\\iskillservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\services\\icandidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\services\\icandidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\services\\candidateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\migrations\\hrdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\migrations\\hrdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\migrations\\20260512092651_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\migrations\\20260512092651_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\controllers\\candidatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\controllers\\candidatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46BBD5B8-0146-4DBE-A009-0FDBAE58746C}|HRPlatform.Tests\\HRPlatform.Tests.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46BBD5B8-0146-4DBE-A009-0FDBAE58746C}|HRPlatform.Tests\\HRPlatform.Tests.csproj|solutionrelative:hrplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.api\\hrplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AC1FAE4-7219-46BF-8D61-8C2041B6F033}|HRPlatform.API\\HRPlatform.API.csproj|solutionrelative:hrplatform.api\\hrplatform.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46BBD5B8-0146-4DBE-A009-0FDBAE58746C}|HRPlatform.Tests\\HRPlatform.Tests.csproj|c:\\users\\pc\\onedrive\\desktop\\radna povr\u0161ina\\zadatak\\hrplatform\\hrplatform.tests\\hrplatform.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{46BBD5B8-0146-4DBE-A009-0FDBAE58746C}|HRPlatform.Tests\\HRPlatform.Tests.csproj|solutionrelative:hrplatform.tests\\hrplatform.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HRDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Migrations\\HRDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Migrations\\HRDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Migrations\\HRDbContextModelSnapshot.cs",
+              "RelativeToolTip": "HRPlatform.API\\Migrations\\HRDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:49:12.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260512092651_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Migrations\\20260512092651_InitialCreate.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Migrations\\20260512092651_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Migrations\\20260512092651_InitialCreate.cs",
+              "RelativeToolTip": "HRPlatform.API\\Migrations\\20260512092651_InitialCreate.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:48:57.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "HRPlatform.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "HRPlatform.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:47:57.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Program.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Program.cs",
+              "RelativeToolTip": "HRPlatform.API\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwCYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:04:49.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Controllers\\SkillsController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "HRPlatform.API\\Controllers\\SkillsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:03:41.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CandidatesController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Controllers\\CandidatesController.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Controllers\\CandidatesController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Controllers\\CandidatesController.cs",
+              "RelativeToolTip": "HRPlatform.API\\Controllers\\CandidatesController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:03:03.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\CandidateService.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Services\\CandidateService.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\CandidateService.cs",
+              "RelativeToolTip": "HRPlatform.API\\Services\\CandidateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:02:13.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICandidateService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\ICandidateService.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Services\\ICandidateService.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\ICandidateService.cs",
+              "RelativeToolTip": "HRPlatform.API\\Services\\ICandidateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:01:40.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SkillService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\SkillService.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Services\\SkillService.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\SkillService.cs",
+              "RelativeToolTip": "HRPlatform.API\\Services\\SkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:00:49.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISkillService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\ISkillService.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Services\\ISkillService.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Services\\ISkillService.cs",
+              "RelativeToolTip": "HRPlatform.API\\Services\\ISkillService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:59:33.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\DTOs\\Dtos.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\DTOs\\Dtos.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\DTOs\\Dtos.cs",
+              "RelativeToolTip": "HRPlatform.API\\DTOs\\Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:57:16.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hrdbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Hrdbcontext.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Models\\Hrdbcontext.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Hrdbcontext.cs",
+              "RelativeToolTip": "HRPlatform.API\\Models\\Hrdbcontext.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:56:20.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Class.cs",
+              "RelativeToolTip": "HRPlatform.API\\Models\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:55:15.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Models\\Skill.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Skill.cs",
+              "RelativeToolTip": "HRPlatform.API\\Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:54:39.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Candidate.cs",
+              "RelativeDocumentMoniker": "HRPlatform.API\\Models\\Candidate.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\Models\\Candidate.cs",
+              "RelativeToolTip": "HRPlatform.API\\Models\\Candidate.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:53:50.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HRPlatform.Tests",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.Tests\\HRPlatform.Tests.csproj",
+              "RelativeDocumentMoniker": "HRPlatform.Tests\\HRPlatform.Tests.csproj",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.Tests\\HRPlatform.Tests.csproj",
+              "RelativeToolTip": "HRPlatform.Tests\\HRPlatform.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T08:50:45.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HRPlatform.API",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\HRPlatform.API.csproj",
+              "RelativeDocumentMoniker": "HRPlatform.API\\HRPlatform.API.csproj",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\Radna povr\u0161ina\\Zadatak\\HRPlatform\\HRPlatform.API\\HRPlatform.API.csproj",
+              "RelativeToolTip": "HRPlatform.API\\HRPlatform.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T08:49:05.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 151,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1000,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
